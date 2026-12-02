@@ -119,6 +119,22 @@ def thumbs(p, base=""):
 ASSET_V = "%d" % max(os.path.getmtime(os.path.join(ROOT, "assets", f)) for f in ("style.css", "site.js", "favicon.svg", "favicon-64.png"))
 
 
+def bio_html():
+    """Bio text. "bio_changes" in data/site.json lists dated rewordings ({from: YYYY-MM-DD, old, new}):
+    once the date has passed the build writes the new wording; before it, the old wording is
+    marked so that site.js shows the new one to visitors from that date without a rebuild."""
+    import datetime
+    text = esc(' '.join(site['bio']))
+    today = datetime.date.today().isoformat()
+    for c in site.get("bio_changes", []):
+        old, new = esc(c["old"]), esc(c["new"])
+        if today >= c["from"]:
+            text = text.replace(old, new)
+        else:
+            text = text.replace(old, '<span data-from="%s" data-new="%s">%s</span>' % (c["from"], new.replace('"', '&quot;'), old))
+    return text
+
+
 # Visitor statistics (GoatCounter): set "stats": {"goatcounter": "<code>", "since": "..."} in data/site.json.
 # With no code set, nothing is added to the pages.
 _stats = site.get("stats") or {}
@@ -233,7 +249,7 @@ home = f"""
 <div class="columns">
   <section class="bio">
     <h2 class="big">Bio</h2>
-    <p>{esc(' '.join(site['bio']))}</p>
+    <p>{bio_html()}</p>
   </section>
   <section>
     <h2 class="big">Latest News</h2>

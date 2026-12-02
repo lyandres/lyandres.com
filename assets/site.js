@@ -171,3 +171,11 @@
   window.addEventListener('hashchange', apply);
   apply();
 })();
+
+// Dated rewordings (see bio_html in build.py): show the new text once its date has come.
+(function () {
+  var d = new Date(), today = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  Array.prototype.forEach.call(document.querySelectorAll('[data-from][data-new]'), function (el) {
+    if (today >= el.dataset.from) el.textContent = el.dataset.new;
+  });
+})();
