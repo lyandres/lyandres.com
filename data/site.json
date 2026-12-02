@@ -4,8 +4,7 @@
  "roles": [
   "Professor of Finance",
   "The Isaac Gilinski Chair of Tech and Innovation",
-  "Finance Area Head",
-  "Editor of Journal of Corporate Finance"
+  "Finance Area Head"
  ],
  "affiliation": [
   "Coller School of Management",
@@ -16,7 +15,7 @@
  "bio": [
   "Evgeny Lyandres’ research focuses on the interaction between firms’ financial and operating strategies, and on the effects of product market competition on firms’ financial decisions, such as capital structure choices, M&A strategies and going-public choices. He is also interested in applications of real options theory to firms’ financial and investment decisions. Recently, his research focus has shifted largely to applications of blockchain technology in finance and to Decentralized Finance (DeFi).",
   "His theoretical and empirical papers have been published in leading finance journals, such as the Journal of Finance, Journal of Financial Economics, Review of Financial Studies, Management Science, Journal of Business, Review of Finance, and Journal of Financial and Quantitative Analysis, among many others, and have received numerous awards and prizes.",
-  "Evgeny serves as a Co-editor of the Journal of Corporate Finance and as an Associate Editor of several journals. He teaches courses on blockchain and DeFi at the BA, MSc, executive education, and PhD levels on four continents."
+  "Evgeny serves as an Associate Editor of several journals. He teaches courses on blockchain and DeFi at the BA, MSc, executive education, and PhD levels on four continents."
  ],
  "profiles": [
   {
@@ -50,12 +49,6 @@
    "short": "FTG",
    "url": "https://financetheory.org/",
    "menu": "Finance Theory"
-  },
-  {
-   "label": "Journal of Corporate Finance",
-   "short": "JCF",
-   "url": "https://www.sciencedirect.com/journal/journal-of-corporate-finance",
-   "menu": "Journal of Corporate Finance"
   }
  ],
  "news": [
